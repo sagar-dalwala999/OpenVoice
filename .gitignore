@@ -11,4 +11,4 @@ build
 *.egg-info/
 *.zip
 node_modules
-.env
+config.bat
